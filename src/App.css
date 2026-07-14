@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body{
+    background-color:white; 
+    padding:30px;
+    font-Family: "'Cormorant Garamond', serif";
+}
+.sri{
+    margin-left: -200px;
+    margin-top: -150px;
+}
